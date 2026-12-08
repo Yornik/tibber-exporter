@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/Yornik/tibber-exporter/compare/v1.2.0...v1.2.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/coder/websocket to v1.8.16 ([#32](https://github.com/Yornik/tibber-exporter/issues/32)) ([14b3709](https://github.com/Yornik/tibber-exporter/commit/14b3709bef8d4af1342aa4205d2155451364b5ff))
+
 ## [1.2.0](https://github.com/Yornik/tibber-exporter/compare/v1.1.2...v1.2.0) (2026-10-25)
 
 
