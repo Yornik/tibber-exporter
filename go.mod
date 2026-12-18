@@ -3,8 +3,8 @@ module github.com/terjesannum/tibber-exporter
 go 1.26.0
 
 require (
-	github.com/coder/websocket v1.8.16
-	github.com/hasura/go-graphql-client v0.16.0
+	github.com/coder/websocket v1.8.17
+	github.com/hasura/go-graphql-client v0.16.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/common v0.74.0
 )
